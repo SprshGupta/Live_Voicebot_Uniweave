@@ -1,0 +1,10 @@
+# .gitignore
+*.pyc
+__pycache__/
+.env
+*.ogg
+*.onnx
+*.ipynb_checkpoints/*
+*/.ipynb_checkpoints
+dfn_debug.log
+venv/
